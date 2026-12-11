@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/libc) as the `libc` feature (`import mcpplibs.mwrap.libc;`). This repository and its published packages stay as they are and get no new releases.
+
 # libc
 
 > The C standard library (ISO C17) through C++23 modules, with its macros as C++ names.
