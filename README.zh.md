@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/libc) 中作为 `libc` feature 统一维护（`import mcpplibs.mwrap.libc;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # libc
 
 > C 标准库（ISO C17）以 C++23 模块提供，其宏成为 C++ 名字。
