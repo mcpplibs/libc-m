@@ -1,4 +1,5 @@
-> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/libc) as the `libc` feature (`import mcpplibs.mwrap.libc;`). This repository and its published packages stay as they are and get no new releases.
+> [!WARNING]
+> This repository has moved to [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap), where [`libc`](https://github.com/mcpplibs/mwrap/tree/main/modules/libc) is maintained; it gets no new releases.
 
 # libc
 
